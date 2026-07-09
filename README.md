@@ -25,6 +25,8 @@ Make sure you have a C++17 compiler and Linux environment (WSL or native Linux).
 g++ -std=c++17 -o mortis mortis.cpp
 This produces the mortis executable.
 
+---
+
 ##Usage
 bash
 ./mortis <working-directory> <executable> [args...]
@@ -33,6 +35,8 @@ bash
 <executable>: Path to the program you want to monitor (absolute or relative).
 
 [args...]: Arguments passed to the executable.
+
+---
 
 
 ##Examples
@@ -44,6 +48,8 @@ Run a local binary in the current directory:
 
 ##bash
 ./mortis . ./myprogram arg1 arg2
+
+---
 
 
 ##Output
@@ -64,6 +70,8 @@ Last known state (before death):
 Exited normally with code: 0
 ============================
 
+---
+
 
 ##Notes
 Mortis relies on the Linux /proc filesystem, so it only works on Linux/WSL.
@@ -71,6 +79,9 @@ Mortis relies on the Linux /proc filesystem, so it only works on Linux/WSL.
 If you want to monitor scripts, always pass the interpreter (node, python, etc.) as the executable, followed by the script path.
 
 Use absolute paths for reliability, especially when running inside WSL.
+---
 
 ##License
 This project is for educational purposes. Feel free to modify and extend it.
+
+---
